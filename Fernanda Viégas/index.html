@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Fernanda Viégas · Data Artist</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-index">
+  
+  <!-- Canvas Wind Map très animé -->
+  <canvas id="windCanvas"></canvas>
+  
+  <header class="site-header">
+    <a href="index.html" class="brand-initials">FV</a>
+    <nav class="main-nav">
+      <a href="index.html">Accueil</a>
+      <a href="biographie.html">Biographie</a>
+      <a href="travaux.html">Travaux</a>
+      <a href="apropos.html">À propos</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="hero-index">
+    <section class="intro-index">
+      <h1 class="hero-title">
+        Fernanda <span class="highlight">Viégas</span>
+      </h1>
+      <p class="hero-subtitle">Data artist · Visualisation sociale · Intelligence collective</p>
+      <p class="hero-text">
+        Pionnière de la visualisation de données, Fernanda Viégas transforme conversations, emails, 
+        couleurs et vents en paysages visuels sensibles. Ses travaux explorent les aspects sociaux, 
+        collaboratifs et artistiques de l'information.
+      </p>
+      <p class="hero-meta">
+        Du MIT Media Lab à Harvard et Google, elle invente des outils qui rendent les données 
+        accessibles, émotionnelles et poétiques.
+      </p>
+
+      <!-- Section statistiques dans la colonne gauche -->
+      <div class="stats-container-inline">
+        <div class="stat-item">
+          <div class="stat-number">50+</div>
+          <div class="stat-label">Publications</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">25+</div>
+          <div class="stat-label">Années</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">30k+</div>
+          <div class="stat-label">Citations</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">∞</div>
+          <div class="stat-label">Conférences</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Navigation en losange/toile -->
+    <section class="web-nav-wrapper">
+      <div class="web-diamond">
+        
+        <!-- SVG pour les lignes -->
+        <svg class="diamond-svg" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+          <!-- Contour du losange -->
+          <path d="M 200 50 L 350 200 L 200 350 L 50 200 Z" 
+                fill="none" 
+                stroke="rgba(74, 158, 255, 0.5)" 
+                stroke-width="2"/>
+                  </svg>
+
+        <!-- Texte central -->
+        <div class="diamond-center">
+          <div class="center-title">Navigation</div>
+          <div class="center-subtitle"></div>
+        </div>
+
+        <!-- Points cliquables aux 4 coins exactement -->
+        <a href="biographie.html" class="diamond-node diamond-node--top">
+          <span class="node-dot"></span>
+          <span class="node-label">Biographie</span>
+        </a>
+
+        <a href="travaux.html" class="diamond-node diamond-node--right">
+          <span class="node-dot"></span>
+          <span class="node-label">Travaux</span>
+        </a>
+
+        <a href="apropos.html" class="diamond-node diamond-node--bottom">
+          <span class="node-dot"></span>
+          <span class="node-label">À propos</span>
+        </a>
+
+        <a href="contact.html" class="diamond-node diamond-node--left">
+          <span class="node-dot"></span>
+          <span class="node-label">Contact</span>
+        </a>
+      </div>
+    </section>
+  </main>
+ <!-- Footer -->
+      <section class="contact-footer">
+        <p>2025 Site Fernanda Viégas. Tous droits réservés. | Site créé par Jibril Kongo.</p>
+      </section>
+  <script src="wind-background.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

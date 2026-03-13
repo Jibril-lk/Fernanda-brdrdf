@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Phrase Net · Fernanda Viégas</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-detail">
+  
+  <header class="site-header">
+    <a href="index.html" class="brand-initials">FV</a>
+    <nav class="main-nav">
+      <a href="index.html">Accueil</a>
+      <a href="biographie.html">Biographie</a>
+      <a href="travaux.html">Travaux</a>
+      <a href="apropos.html">À propos</a>
+      <a href="sources-contact.html">Sources & Contact</a>
+    </nav>
+  </header>
+
+  <main class="detail-main">
+    <article class="detail-article">
+      <h1 class="detail-title">Phrase Net</h1>
+      <p class="detail-meta">Fernanda Viégas, Martin Wattenberg & Frank van Ham · 2008</p>
+
+      <div class="detail-content">
+        <p>
+          Phrase Net cartographie les relations entre différents mots utilisés dans un texte. 
+          Le système utilise une forme simple de pattern matching pour offrir multiples vues 
+          des concepts contenus dans un livre, discours ou poème.
+        </p>
+        <p>
+          Par exemple, un graphe de mots créé à partir du roman "Pride and Prejudice" de Jane Austen 
+          avec le pattern "X and Y" révèle un réseau où deux mots sont connectés s'ils apparaissent 
+          ensemble dans cette structure. "Jane" et "Elizabeth" sont liées par une flèche épaisse 
+          car la phrase "Jane and Elizabeth" apparaît 10 fois dans le roman.
+        </p>
+        <p>
+          Le résultat est une vue étonnamment cohérente des concepts du livre : cluster des 
+          personnages principaux, groupes séparés sur émotion et attitude. Des patterns plus 
+          spécifiques donnent des résultats inattendus, comme "X begat Y" dans la Bible King James.
+        </p>
+      </div>
+
+      <div class="detail-actions">
+        <a href="http://hint.fm/projects/phrasenet/" class="btn-original" target="_blank" rel="noopener">
+          Voir le projet original
+        </a>
+        <a href="travaux.html" class="btn-back">Retour aux travaux</a>
+      </div>
+    </article>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
